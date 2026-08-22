@@ -1,0 +1,7 @@
+project_id = "your-project-ref"
+
+[functions.ask]
+verify_jwt = true
+
+[functions.ingest]
+verify_jwt = true
